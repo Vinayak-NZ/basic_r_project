@@ -1,0 +1,9 @@
+renv/*
+!renv/activate.R
+!renv/settings.json
+renv/library/
+renv/local/
+renv/python/
+renv/staging/
+.Rhistory
+.RData
